@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto: Squad de HR Tech & Automação</title>
+    <!-- Inclui a fonte Inter do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Inclui o CDN do Tailwind CSS para classes de utilidade -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            @apply bg-gray-50 text-gray-800;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 antialiased">
+    <!-- Seção do Cabeçalho (Header) -->
+    <header class="bg-indigo-700 text-white py-12 px-6 shadow-lg">
+        <div class="container mx-auto text-center px-4">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-2">PROJETO: Squad de HR Tech & Automação</h1>
+            <p class="text-lg sm:text-xl font-medium opacity-90">Reinventando o RH com Tecnologia e Agilidade</p>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal (Main) -->
+    <main>
+        <!-- Seção 1: Por Que a Tecnologia no RH? (Fundo Escuro) -->
+        <section id="introducao" class="bg-gray-800 text-gray-100 py-16 px-6 sm:px-12 md:px-24">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">Por Que a Tecnologia no RH?</h2>
+                <p class="text-base sm:text-lg mb-4 text-center">No mundo atual, a tecnologia não é mais um luxo, mas uma necessidade para o RH. A automação de processos libera o time de RH para focar no que realmente importa: as pessoas e a estratégia do negócio.</p>
+                
+                <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-center mt-8">Ao integrar a tecnologia, o RH:</h3>
+                <ul class="list-disc list-inside space-y-2 max-w-2xl mx-auto">
+                    <li><strong class="font-bold">Ganha Eficiência:</strong> Reduz o tempo e custo de contratação.</li>
+                    <li><strong class="font-bold">Melhora a Experiência:</strong> Oferece processos mais rápidos e transparentes para candidatos e colaboradores.</li>
+                    <li><strong class="font-bold">Torna-se Estratégico:</strong> Usa dados para tomar decisões mais inteligentes, transformando-se em um pilar de crescimento para a empresa.</li>
+                </ul>
+                <p class="mt-8 text-center text-indigo-400 font-bold text-lg sm:text-xl">Em suma, a tecnologia é a chave para um RH mais ágil, preciso e humano.</p>
+            </div>
+        </section>
+
+        <!-- Seção 2: O Desafio Atual do RH (Fundo Claro) -->
+        <section id="desafio-atual" class="bg-white text-gray-800 py-16 px-6 sm:px-12 md:px-24">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-10 text-center">O Desafio Atual do RH</h2>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-600">Contexto:</h3>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>Processos manuais e repetitivos (triagem, agendamento, onboarding).</li>
+                            <li>Alto consumo de tempo e recursos.</li>
+                            <li>Risco de erros humanos e inconsistências.</li>
+                            <li>Experiência do candidato e colaborador impactada negativamente.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-600">A Oportunidade:</h3>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>Transformar o RH em um centro de inovação e valor estratégico.</li>
+                            <li>Liberar o time de RH para foco em pessoas e estratégia.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Nossa Visão: O Squad de HR Digital (Fundo Escuro) -->
+        <section id="nossa-visao" class="bg-gray-800 text-gray-100 py-16 px-6 sm:px-12 md:px-24">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-10 text-center">Nossa Visão: O Squad de HR Digital</h2>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="bg-gray-700 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-300">O Que É:</h3>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>Um time multidisciplinar e ágil, dedicado a inovar no RH.</li>
+                            <li>Foco em identificar, desenvolver e implementar soluções tecnológicas.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-700 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-300">Por Que Um Squad?</h3>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li><strong class="font-bold">Agilidade:</strong> Entregas rápidas e incrementais.</li>
+                            <li><strong class="font-bold">Foco:</strong> Expertise concentrada na automação e digitalização do RH.</li>
+                            <li><strong class="font-bold">Colaboração:</strong> RH e Digital trabalhando juntos, lado a lado.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: Objetivos e Impacto Esperado (Fundo Claro) -->
+        <section id="objetivos-impacto" class="bg-white text-gray-800 py-16 px-6 sm:px-12 md:px-24">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-10 text-center">Objetivos e Impacto Esperado</h2>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-600">Metas Essenciais:</h3>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>Reduzir o Tempo de Contratação.</li>
+                            <li>Diminuir o Custo por Contratação.</li>
+                            <li>Automatizar Tarefas Operacionais do RH.</li>
+                            <li>Elevar a Satisfação de Candidatos e Colaboradores.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-600">Resultados Amplos:</h3>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li><strong class="font-bold">Produtividade:</strong> RH mais eficiente e estratégico.</li>
+                            <li><strong class="font-bold">Marca Empregadora:</strong> Melhor experiência para todas as pessoas.</li>
+                            <li><strong class="font-bold">Dados:</strong> Decisões baseadas em informações e insights.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 5: Composição e Habilidades do Squad (Fundo Escuro) -->
+        <section id="composicao-squad" class="bg-gray-800 text-gray-100 py-16 px-6 sm:px-12 md:px-24">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-6 text-center">Composição e Habilidades do Squad</h2>
+                <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-center">Um Time Estratégico:</h3>
+                <ul class="list-disc list-inside space-y-2 max-w-2xl mx-auto">
+                    <li><strong class="font-bold">Owner (RH):</strong> Guardião do Projeto (Ton - Henrique).</li>
+                    <li><strong class="font-bold">Equipe Digital:</strong> Desenvolvedor(a) das soluções e integrações.</li>
+                    <li><strong class="font-bold">Especialista em RH/R&S:</strong> Conhecimento profundo dos processos.</li>
+                    <li><strong class="font-bold">Analista de Dados:</strong> Métricas, relatórios e insights.</li>
+                    <li><strong class="font-bold">UX/UI Designer (Opcional):</strong> Experiência de uso e interfaces intuitivas.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Seção 6: Foco Inicial e Tecnologias (Fundo Claro) -->
+        <section id="foco-tecnologias" class="bg-white text-gray-800 py-16 px-6 sm:px-12 md:px-24">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-10 text-center">Foco Inicial e Tecnologias</h2>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-600">Primeiras Prioridades:</h3>
+                        <h4 class="text-lg font-bold mb-2">Recrutamento & Seleção:</h4>
+                        <ul class="list-disc list-inside space-y-2 mb-4">
+                            <li>Implementação de ATS (ex: Recruta.AI, Sênior e outros).</li>
+                            <li>Automação de todo processo de R&S.</li>
+                        </ul>
+                        <h4 class="text-lg font-bold mb-2">Admissão & Onboarding:</h4>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li>Comunicação com novos colaboradores.</li>
+                            <li>Comunicação com gestão direta.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-inner">
+                        <h3 class="text-xl sm:text-2xl font-semibold mb-4 text-indigo-600">Tecnologias Habilitadoras:</h3>
+                        <ul class="list-disc list-inside space-y-2">
+                            <li><strong class="font-bold">Plataformas:</strong> ATSs, HCMs (Senior Sistemas, Recruta.Ai ou Gupy).</li>
+                            <li><strong class="font-bold">Comunicação:</strong> Slack.</li>
+                            <li><strong class="font-bold">Automação:</strong> Zapier, Make, Python.</li>
+                            <li><strong class="font-bold">Dados:</strong> Power BI, Google Data Studio.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 7: Próximos Passos e Chamada para Ação (Fundo Escuro) -->
+        <section id="proximos-passos" class="bg-gray-800 text-gray-100 py-16 px-6 sm:px-12 md:px-24">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-6">Próximos Passos e Chamada para Ação</h2>
+                <h3 class="text-xl sm:text-2xl font-semibold mb-4">Nosso Roadmap:</h3>
+                <ul class="list-disc list-inside space-y-2 mb-8 max-w-2xl mx-auto text-left">
+                    <li><strong class="font-bold">Fase 1 (Sprints 1):</strong> Descoberta e Mapeamento Completo do RH.</li>
+                    <li><strong class="font-bold">Fase 2 (Sprints 2):</strong> Planejamento e Seleção de Ferramentas.</li>
+                    <li><strong class="font-bold">Fase 3 (Sprints 3):</strong> Desenvolvimento e Teste das Primeiras Automações.</li>
+                    <li><strong class="font-bold">Fase 4 (Sprints 4):</strong> Comunicação das novas automações.</li>
+                    <li><strong class="font-bold">Ciclo Contínuo:</strong> Evolução e novas automações.</li>
+                </ul>
+                <p class="text-xl sm:text-2xl font-bold mt-8 text-indigo-400">Sua aprovação é essencial para iniciarmos esta jornada de transformação!</p>
+                <p class="text-xl sm:text-2xl font-bold mt-2 text-indigo-400">Vamos juntos construir o futuro do RH da nossa empresa.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé (Footer) -->
+    <footer class="bg-gray-900 text-gray-400 py-6 px-4">
+        <div class="container mx-auto text-center text-sm">
+            <p>&copy; 2024 Squad de HR Tech & Automação. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
